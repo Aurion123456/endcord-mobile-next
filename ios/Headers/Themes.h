@@ -1,0 +1,16 @@
+#import <Foundation/Foundation.h>
+#import <objc/message.h>
+
+#import "Logger.h"
+#import "Utils.h"
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+void initializeThemeColors(NSDictionary *semanticColors, NSDictionary *rawColors);
+void setNativeThemeColors(NSDictionary *nativeColors);
+
+#ifdef __cplusplus
+}
+#endif

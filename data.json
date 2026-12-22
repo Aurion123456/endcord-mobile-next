@@ -1,0 +1,10 @@
+﻿{
+    "bytecode":  [
+                     "endcord.v98.hbc",
+                     "endcord.v99.hbc"
+                 ],
+    "source":  "ios theme fix branch ios-ci/themes",
+    "commit":  "a8284db11ef0fada6fc1ad25cb9b3e6b89f259dd",
+    "bundle":  "endcord.min.js",
+    "builtAt":  "2026-12-22T21:19:10Z"
+}

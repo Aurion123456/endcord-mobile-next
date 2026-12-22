@@ -1,0 +1,6 @@
+run: https://github.com/Aurion123456/endcord-mobile-next/actions/runs/51172672323
+commit: 33352496db752a8ef19cea1434b00ed8bbe81d0a
+tweak: success 1.0.8
+simulator: abandoned
+ipa: success
+discord: 354.0
